@@ -1,7 +1,7 @@
 pelican==4.12.0
 Markdown==3.11.4
 beautifulsoup4==4.15.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 lxml==6.2.1
 pelican-sitemap==1.2.2
 pelican-neighbors==1.2.0
