@@ -17,8 +17,8 @@
     "dependencies": {
         "@babel/cli": "^7.28.3",
         "@babel/preset-env": "^7.28.3",
-        "@tailwindcss/cli": "^4.1.14",
-        "@tailwindcss/postcss": "^4.1.14",
+        "@tailwindcss/cli": "^4.3.5",
+        "@tailwindcss/postcss": "^4.3.5",
         "autoprefixer": "^10.4.21",
         "chokidar": "^4.0.3",
         "cross-env": "^10.1.0",
