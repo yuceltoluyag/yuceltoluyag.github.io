@@ -15,7 +15,7 @@
         "build:all:prod": "cross-env NODE_ENV=production npm-run-all build:css build:js"
     },
     "dependencies": {
-        "@babel/cli": "^7.28.3",
+        "@babel/cli": "^8.1.7",
         "@babel/preset-env": "^7.28.3",
         "@tailwindcss/cli": "^4.3.5",
         "@tailwindcss/postcss": "^4.3.5",
