@@ -22,7 +22,7 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
       - name: Install dependencies
         run: |
@@ -48,12 +48,10 @@ jobs:
           LC_ALL: tr_TR.UTF-8
         run: |
           locale -a
-          pelican --settings publishconf.py \
-                  --extra-settings "SITEURL=\"https://yuceltoluyag.github.io\"" \
-                  --extra-settings "FEED_DOMAIN=\"https://yuceltoluyag.github.io\"" \
-                  --output output
+          pelican --settings publishconf.py --output output
 
       - name: Upload Pages artifact
+        if: ${{ !env.ACT }}
         # Sürümü v3'e düşürdük
         uses: actions/upload-pages-artifact@v5
         with:
@@ -61,6 +59,7 @@ jobs:
           include-hidden-files: true
 
       - name: Deploy to GitHub Pages
+        if: ${{ !env.ACT }}
         id: deployment
         # deploy-pages action'ının v4 olması sorun değil
         uses: actions/deploy-pages@v5

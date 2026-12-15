@@ -281,7 +281,7 @@ common_plugins = [
     "plugins.embed_tweet",
 ]
 dev_plugins = common_plugins.copy()
-prod_extra_plugins = ["pelican.plugins.seo"]
+prod_extra_plugins = []
 prod_plugins = common_plugins + prod_extra_plugins
 PLUGINS = prod_plugins if PUBLISH else dev_plugins
 
