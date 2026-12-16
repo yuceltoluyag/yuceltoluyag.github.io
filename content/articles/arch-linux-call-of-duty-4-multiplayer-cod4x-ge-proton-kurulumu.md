@@ -505,6 +505,13 @@ Sonuç olarak Call of Duty 4 multiplayer istemcisini Arch Linux üzerinde GE-Pro
 
 Bununla birlikte donmanın nedeni henüz teşhis edilmiş değil. Oyun bir oturumda başarılı çalıştı diye uzun vadeli kararlılık konusunda kesin bir sonuca varmak istemiyorum. Donma tekrar yaşanırsa gerçek hata kaydını incelemek gerekiyor.
 
+<script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1/lite-youtube.min.js"></script>
+
+<lite-youtube
+    videoid="q9nW8EtI21Q"
+    title="Arch Linux'ta Call of Duty 4 Multiplayer: CoD4x ve GE-Proton Kurulumu">
+</lite-youtube>
+
 ## Kaynaklar
 
 - [CoD4x – Resmî istemci kurulum belgeleri](https://github.com/callofduty4x/cod4x-docs/blob/master/cod4x-client/installation.md){: target="_blank" rel="noopener noreferrer"} — CoD4x istemcisinin kurulumu ve Linux/Wine hakkındaki proje belgeleri.

@@ -40,9 +40,7 @@ As shown in the image above:
 
 ### Video Guide 🎥
 
-<script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1/lite-youtube.min.js"></script>
-
-<lite-youtube videoid="pggW_tyFG7k"></lite-youtube>
+[Youtube Channel](https://www.youtube.com/@yuceltoluyag)
 
 By applying these methods, you can manage your Facebook groups more effectively. **However, remember, act naturally, without spamming!** 🚀 If you have questions, you can leave a comment. 😊
 

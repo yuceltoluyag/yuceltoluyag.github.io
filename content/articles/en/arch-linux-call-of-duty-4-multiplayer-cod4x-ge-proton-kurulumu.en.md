@@ -504,6 +504,13 @@ As a result, I was able to run the Call of Duty 4 multiplayer client with GE-Pro
 
 However, the cause of the freeze has not been diagnosed. Although the game ran successfully in one session, I do not want to reach a definite conclusion about long-term stability. If the freeze occurs again, the actual error log needs to be inspected.
 
+<script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1/lite-youtube.min.js"></script>
+
+<lite-youtube
+    videoid="q9nW8EtI21Q"
+    title="Installing Call of Duty 4 Multiplayer on Arch Linux: CoD4x and GE-Proton">
+</lite-youtube>
+
 ## Sources
 
 - [CoD4x – Official client installation documentation](https://github.com/callofduty4x/cod4x-docs/blob/master/cod4x-client/installation.md){: target="_blank" rel="noopener noreferrer"} — Installation of the CoD4x client and project documentation on Linux/Wine.

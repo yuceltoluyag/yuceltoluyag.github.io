@@ -42,9 +42,7 @@ Yukarıdaki resimde gösterildiği gibi:
 
 ### Video Rehber 🎥
 
-<script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1/lite-youtube.min.js"></script>
-
-<lite-youtube videoid="pggW_tyFG7k"></lite-youtube>
+[Youtube Kanalım](https://www.youtube.com/@yuceltoluyag)
 
 Bu yöntemleri uygulayarak Facebook gruplarınızı daha etkili şekilde yönetebilirsiniz. **Ancak unutmayın, spam yapmadan, doğal bir şekilde hareket edin!** 🚀 Eğer sorularınız varsa, yorum bırakabilirsiniz. 😊
 
