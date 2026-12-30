@@ -284,7 +284,7 @@ Also, do not forget the backup topic. To avoid having to prepare the artwork you
 If you have a different method related to the steps shown in the video or a more practical backup tool, you can share it in the comments. I will learn something too. There is no error-free bash; if I missed something in a command or step, feel free to correct it.
 
 Thank you for watching and reading.
-
+<script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1/lite-youtube.min.js"></script>
 ## Video Guide
 <lite-youtube
     videoid="hzWeEfmdF5w"

@@ -15,22 +15,22 @@
         "build:all:prod": "cross-env NODE_ENV=production npm-run-all build:css build:js"
     },
     "dependencies": {
-        "@babel/cli": "^8.1.7",
-        "@babel/preset-env": "^7.28.3",
+        "@babel/cli": "^8.1.8",
+        "@babel/preset-env": "^8.1.5",
         "@tailwindcss/cli": "^4.3.5",
         "@tailwindcss/postcss": "^4.3.5",
-        "autoprefixer": "^10.4.21",
-        "chokidar": "^4.0.3",
+        "autoprefixer": "^10.7.1",
+        "chokidar": "^6.0.1",
         "cross-env": "^10.1.0",
-        "cssnano": "^10.1.1",
-        "daisyui": "^5.3.3",
+        "cssnano": "^10.3.0",
+        "daisyui": "^5.8.3",
         "npm-run-all": "^4.1.5",
-        "postcss": "^8.5.23",
-        "postcss-cli": "^11.0.1",
-        "postcss-import": "^16.1.1",
-        "postcss-nesting": "^13.0.2",
-        "tailwindcss": "^4.1.14",
-        "terser": "^5.51.3"
+        "postcss": "^8.5.35",
+        "postcss-cli": "^12.0.0",
+        "postcss-import": "^17.0.1",
+        "postcss-nesting": "^14.0.3",
+        "tailwindcss": "^4.3.5",
+        "terser": "^5.51.4"
     },
     "browserslist": {
         "production": [
